@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Sairam VLSI Banner">
+</p>
 # Hi, I'm Sairam 👋
 
 ### Electronics & Communication Engineering Student
