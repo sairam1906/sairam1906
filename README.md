@@ -110,5 +110,5 @@ Exploring optimization techniques for impedance matching in RF coil applications
 </p>
 
 <p align="center">
-  <sub>Open to learning, collaboration and opportunities in VLSI & Digital Design.</sub>
+  <i>Designing today. Innovating tomorrow.</i>
 </p>
