@@ -90,6 +90,12 @@ Exploring optimization techniques for impedance matching in RF coil applications
   <img src="https://streak-stats.demolab.com/?user=sairam1906&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
 </p>
 
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sairam1906&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph">
+</p>
+
 
 ## 🤝 Connect With Me
 
