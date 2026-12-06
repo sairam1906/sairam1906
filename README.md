@@ -92,22 +92,23 @@ Exploring optimization techniques for impedance matching in RF coil applications
 
 
 
-## 🤝 Connect With Me
+
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="mailto:saiakash920@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/>
   </a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sairam-rudra">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/sairam1906">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/>
   </a>
 </p>
-
 
 <p align="center">
-  <i>Building skills. Exploring technology. Creating impact.</i>
+  <sub>Open to learning, collaboration and opportunities in VLSI & Digital Design.</sub>
 </p>
-
