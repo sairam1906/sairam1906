@@ -49,7 +49,7 @@ I'm an Electronics and Communication Engineering student at **SRM University, Ti
 - Explored Genetic Algorithm-based optimization.
 - Evaluated matching performance through simulation.
 
-[View Project](https://github.com/sairam1906/T networking)
+[View Project](https://github.com/sairam1906/T-networking)
 ### 3. Temperature-Aware PZT-Based Structural Health Monitoring
 
 - Developed a prototype using PZT sensors.
