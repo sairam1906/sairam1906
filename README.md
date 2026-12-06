@@ -78,12 +78,18 @@ I'm an Electronics and Communication Engineering student at **SRM University, Ti
 
 Exploring optimization techniques for impedance matching in RF coil applications.
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sairam1906&show_icons=true&theme=tokyonight" height="165" alt="GitHub Statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairam1906&layout=compact&theme=tokyonight" height="165" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=sairam1906&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sairam1906&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="165" alt="Top Languages">
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sairam1906&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
+</p>
+
 
 ## 🤝 Connect With Me
 
